@@ -202,6 +202,22 @@
                     </div>
                 </div>
 
+                <!-- UI Preferences -->
+                <div class="config-section">
+                    <h2>🎨 UI Preferences</h2>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="ui-theme">Interface Theme:</label>
+                            <select id="ui-theme" name="ui_theme::string">
+                                <option value="light">Light (Default) - Purple/Blue</option>
+                                <option value="dark-medieval">Dark Medieval - Parchment & Gold</option>
+                                <option value="dark-scifi">Dark Sci-Fi - Cyan & Neon</option>
+                            </select>
+                            <span class="help-text">Select your preferred interface color scheme</span>
+                        </div>
+                    </div>
+                </div>
+
                 <!-- Summaries -->
                 <div class="config-section">
                     <h2>🗂️ Summaries</h2>
@@ -824,8 +840,33 @@
         </div>
     </div>
     
+    <script src="/js/theme-manager.js"></script>
     <script src="/js/config.js"></script>
     <script>
+        // Theme selector initialization
+        document.addEventListener('DOMContentLoaded', () => {
+            const themeSelect = document.getElementById('ui-theme');
+            
+            // Set initial value from localStorage
+            if (themeSelect) {
+                const savedTheme = window.localStorage.getItem('airpg:theme') || 'light';
+                themeSelect.value = savedTheme;
+                
+                // Apply theme immediately
+                if (window.themeManager) {
+                    window.themeManager.applyTheme(savedTheme, false);
+                }
+                
+                // Save theme when changed
+                themeSelect.addEventListener('change', (e) => {
+                    const theme = e.target.value;
+                    if (window.themeManager) {
+                        window.themeManager.setTheme(theme);
+                    }
+                });
+            }
+        });
+
         // Dynamically enhance mod model selectors if needed
         document.addEventListener('DOMContentLoaded', () => {
             const modelOptionsInput = document.getElementById('model-options');

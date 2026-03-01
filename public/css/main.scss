@@ -33,6 +33,97 @@ body {
   );
   --airpg-modal-text: rgba(255, 255, 255, 0.9);
   --airpg-modal-muted: rgba(255, 255, 255, 0.72);
+  
+  // Light theme (default)
+  --airpg-primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --airpg-primary: #667eea;
+  --airpg-primary-hover: #5a6fd8;
+  --airpg-background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --airpg-glass-bg: rgba(255, 255, 255, 0.1);
+  --airpg-glass-bg-light: rgba(255, 255, 255, 0.2);
+  --airpg-glass-bg-dark: rgba(255, 255, 255, 0.05);
+  --airpg-text-primary: rgba(255, 255, 255, 0.9);
+  --airpg-text-secondary: rgba(255, 255, 255, 0.72);
+  --airpg-text-muted: rgba(255, 255, 255, 0.6);
+  --airpg-border: rgba(255, 255, 255, 0.25);
+  --airpg-border-subtle: rgba(255, 255, 255, 0.15);
+  --airpg-accent: #667eea;
+  --airpg-accent-secondary: #764ba2;
+  --airpg-success: rgba(92, 214, 139, 0.18);
+  --airpg-success-text: #b9ffd1;
+  --airpg-error: rgba(244, 98, 98, 0.18);
+  --airpg-error-text: #ffd6d6;
+  --airpg-scrollbar-track: rgba(255, 255, 255, 0.12);
+  --airpg-scrollbar-thumb: rgba(102, 126, 234, 0.88);
+  --airpg-scrollbar-thumb-hover: rgba(118, 75, 162, 0.9);
+}
+
+// Dark Medieval Theme
+[data-theme="dark-medieval"] {
+  --airpg-primary-gradient: linear-gradient(135deg, #8b5a2b 0%, #4a3728 100%);
+  --airpg-primary: #8b5a2b;
+  --airpg-primary-hover: #a67c52;
+  --airpg-background: linear-gradient(135deg, #2a1f14 0%, #1a140d 100%);
+  --airpg-glass-bg: rgba(139, 90, 43, 0.08);
+  --airpg-glass-bg-light: rgba(139, 90, 43, 0.15);
+  --airpg-glass-bg-dark: rgba(139, 90, 43, 0.04);
+  --airpg-text-primary: rgba(230, 210, 170, 0.92);
+  --airpg-text-secondary: rgba(200, 180, 140, 0.78);
+  --airpg-text-muted: rgba(180, 160, 120, 0.6);
+  --airpg-border: rgba(180, 140, 80, 0.25);
+  --airpg-border-subtle: rgba(180, 140, 80, 0.12);
+  --airpg-accent: #c9a227;
+  --airpg-accent-secondary: #8b5a2b;
+  --airpg-success: rgba(92, 214, 139, 0.12);
+  --airpg-success-text: #b9ffd1;
+  --airpg-error: rgba(244, 98, 98, 0.12);
+  --airpg-error-text: #ffd6d6;
+  --airpg-scrollbar-track: rgba(139, 90, 43, 0.15);
+  --airpg-scrollbar-thumb: rgba(201, 162, 39, 0.7);
+  --airpg-scrollbar-thumb-hover: rgba(201, 162, 39, 0.9);
+  
+  // Modal overrides for medieval theme
+  --airpg-modal-backdrop: rgba(20, 14, 8, 0.85);
+  --airpg-modal-surface: linear-gradient(145deg, rgba(30, 22, 14, 0.96), rgba(20, 15, 10, 0.95));
+  --airpg-modal-border: rgba(180, 140, 80, 0.22);
+  --airpg-modal-shadow: 0 28px 70px rgba(0, 0, 0, 0.7);
+  --airpg-modal-header: linear-gradient(135deg, rgba(201, 162, 39, 0.15), rgba(139, 90, 43, 0.15));
+  --airpg-modal-text: rgba(230, 210, 170, 0.92);
+  --airpg-modal-muted: rgba(200, 180, 140, 0.72);
+}
+
+// Dark Sci-Fi Theme
+[data-theme="dark-scifi"] {
+  --airpg-primary-gradient: linear-gradient(135deg, #00d4ff 0%, #0066cc 100%);
+  --airpg-primary: #00d4ff;
+  --airpg-primary-hover: #33e0ff;
+  --airpg-background: linear-gradient(135deg, #0a0e14 0%, #061220 100%);
+  --airpg-glass-bg: rgba(0, 212, 255, 0.05);
+  --airpg-glass-bg-light: rgba(0, 212, 255, 0.1);
+  --airpg-glass-bg-dark: rgba(0, 212, 255, 0.02);
+  --airpg-text-primary: rgba(200, 230, 255, 0.92);
+  --airpg-text-secondary: rgba(150, 200, 230, 0.78);
+  --airpg-text-muted: rgba(100, 170, 200, 0.6);
+  --airpg-border: rgba(0, 212, 255, 0.25);
+  --airpg-border-subtle: rgba(0, 212, 255, 0.12);
+  --airpg-accent: #00d4ff;
+  --airpg-accent-secondary: #0066cc;
+  --airpg-success: rgba(0, 255, 136, 0.15);
+  --airpg-success-text: #00ff88;
+  --airpg-error: rgba(255, 68, 68, 0.15);
+  --airpg-error-text: #ff4444;
+  --airpg-scrollbar-track: rgba(0, 212, 255, 0.1);
+  --airpg-scrollbar-thumb: rgba(0, 212, 255, 0.6);
+  --airpg-scrollbar-thumb-hover: rgba(0, 255, 255, 0.8);
+  
+  // Modal overrides for sci-fi theme
+  --airpg-modal-backdrop: rgba(0, 20, 30, 0.85);
+  --airpg-modal-surface: linear-gradient(145deg, rgba(10, 20, 28, 0.96), rgba(5, 15, 22, 0.95));
+  --airpg-modal-border: rgba(0, 212, 255, 0.22);
+  --airpg-modal-shadow: 0 28px 70px rgba(0, 100, 120, 0.5);
+  --airpg-modal-header: linear-gradient(135deg, rgba(0, 212, 255, 0.15), rgba(0, 102, 204, 0.15));
+  --airpg-modal-text: rgba(200, 230, 255, 0.92);
+  --airpg-modal-muted: rgba(150, 200, 230, 0.72);
 }
 
 @media (max-width: 900px) {
